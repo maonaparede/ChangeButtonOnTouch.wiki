@@ -17,6 +17,9 @@
         android:text="Button"
         /> 
 
-The "**app:onTouch_background**" tag change the button background when press. Use the tag "**android:background**" to set the background when the button is not press.
+The "**app:onTouch_background**" tag change the button background when press.
+Use the tag "**android:background**" to set the background when the button is not press.
 
-The "**app:onTouch_text_color="#854**" tag change the color Text in button when press. Use the tag "**android:textColor**" to set the text color when the button is not press.
+
+The "**app:onTouch_text_color="#854**" tag change the color Text in button when press.
+Use the tag "**android:textColor**" to set the text color when the button is not press.
