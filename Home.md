@@ -2,6 +2,9 @@
 
 ## This lib was created to make custom buttons quickly;
 
+With this lib, when the button is press, it change the text color and the button background / color.
+
+### XML Example
 
        <com.example.onbutton.OnButton
         android:id="@+id/button2"
@@ -16,6 +19,8 @@
         
         android:text="Button"
         /> 
+
+
 
 The "**app:onTouch_background**" tag change the button background when press.
 Use the tag "**android:background**" to set the background when the button is not press.
