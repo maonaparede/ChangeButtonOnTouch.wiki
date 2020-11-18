@@ -23,3 +23,8 @@ Use the tag "**android:background**" to set the background when the button is no
 
 The "**app:onTouch_text_color="#854**" tag change the color Text in button when press.
 Use the tag "**android:textColor**" to set the text color when the button is not press.
+
+
+
+[Download](https://github.com/maonaparede/ChangeButtonOnTouch_0.1/releases/tag/v0.1)
+Donwload the .aar file and import in your project
